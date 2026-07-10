@@ -1,0 +1,9 @@
+# Rename this file to .env before running the server
+
+# Local MongoDB
+MONGO_URI=mongodb://127.0.0.1:27017/student_feedback
+
+# Or use MongoDB Atlas (cloud), example:
+# MONGO_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/student_feedback
+
+PORT=5000
